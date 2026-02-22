@@ -63,3 +63,6 @@ test_*.py
 # Hugging Face upload folder
 hf_model_upload/
 scripts/hf_model_upload/
+
+poetry.lock
+pyproject.toml
